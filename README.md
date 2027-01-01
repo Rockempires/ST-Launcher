@@ -12,6 +12,12 @@
 
 ## 版本更新
 
+### V1.6
+
+- 优化界面配色与选中态，版本、依赖、扩展等表格的语义状态色在选中行中保持一致；完整适配 Windows 100%/125%/150% 显示缩放，高分屏布局与表格列宽正常。
+- 版本检查完善多分支识别与镜像源探测顺序，版本、扩展和依赖检测并行执行，缩短等待时间，源异常时自动回退。
+- 修复若干已知问题并清理过时引用；发布包继续采用 RSA 签名与 AES-256-GCM 加密封装，V1.5 可直接更新至 V1.6。
+
 ### V1.5
 
 - 新增玻璃质感主题：在「系统设置」开启玻璃效果后，可切换深色/浅色，并通过内置拾色器自定义强调色（支持 HSV 调色、预设色槽和右键恢复默认色）；按钮、开关、输入框、下拉菜单、导航与表格控件统一适配。
@@ -78,13 +84,13 @@
 
 ## 更新启动器
 
-手动更新时，可打开 [V1.5 下载链接](https://github.com/Rockempires/ST-Launcher/releases/download/v1.5/ComfyUI.exe)，并在「另存为」时将文件名设为 **石头版ComfyUI.exe**。发布页显示中文附件标签，GitHub 提供的下载文件名为 ComfyUI.exe。
+手动更新时，可打开 [V1.6 下载链接](https://github.com/Rockempires/ST-Launcher/releases/download/v1.6/ComfyUI.exe)，并在「另存为」时将文件名设为 **石头版ComfyUI.exe**。发布页显示中文附件标签，GitHub 提供的下载文件名为 ComfyUI.exe。
 
 也可在 PowerShell 当前目录直接以中文文件名保存。下载后退出启动器，将文件复制到整合包根目录并替换旧版。
 
-    Invoke-WebRequest 'https://github.com/Rockempires/ST-Launcher/releases/download/v1.5/ComfyUI.exe' -OutFile '石头版ComfyUI.exe'
+    Invoke-WebRequest 'https://github.com/Rockempires/ST-Launcher/releases/download/v1.6/ComfyUI.exe' -OutFile '石头版ComfyUI.exe'
 
-V1.2 起，启动器每次打开时会在后台检查本仓库的正式 Release。发现更高版本后，工作台右上角会显示橙色「有可更新版本」按钮。请先停止 ComfyUI，再点击「有可更新版本」。启动器会下载新版、验证发布签名、替换原 EXE，并自动重新打开。V1.4.3 用户可直接按此流程更新至 V1.5。
+V1.2 起，启动器每次打开时会在后台检查本仓库的正式 Release。发现更高版本后，工作台右上角会显示橙色「有可更新版本」按钮。请先停止 ComfyUI，再点击「有可更新版本」。启动器会下载新版、验证发布签名、替换原 EXE，并自动重新打开。V1.5 及更早版本可直接按此流程更新至 V1.6。
 
 ## 石头作品集
 
